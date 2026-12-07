@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (download again using download_data.py)
+data/raw/*.csv
+data/raw/*.zip
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Environment
+.env
+
+# VS Code
+.vscode/
